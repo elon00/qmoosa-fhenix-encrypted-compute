@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms qmoosa_fhenix_encrypted_compute_reentrancy_blocked
+#print axioms qmoosa_fhenix_encrypted_compute_underpaid_rejected
+#print axioms qmoosa_fhenix_encrypted_compute_zero_owner_rejected
+#print axioms qmoosa_fhenix_encrypted_compute_mint_preserves_cap
+#print axioms qmoosa_fhenix_encrypted_compute_mint_conserves_supply_diff
+end LeanVerify
